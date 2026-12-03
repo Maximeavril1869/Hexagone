@@ -13,8 +13,8 @@
   "frequence_publication": "mensuelle",
   "url_source": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en",
   "licence": "Réutilisation libre avec mention de la source (Eurostat), sous réserve des exceptions signalées par le producteur",
-  "date_publication": "2026-11-24T11:00:00+0100",
-  "date_collecte": "2026-12-01T23:49:30+00:00",
+  "date_publication": "2026-12-02T11:00:00+0100",
+  "date_collecte": "2026-12-03T04:58:39+00:00",
   "url_requete": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&geo=FR&sinceTimePeriod=2018-01"
  },
  "observations": [
@@ -140,7 +140,7 @@
   },
   {
    "periode": "2020-01",
-   "valeur": 8.2,
+   "valeur": 8.3,
    "statut": "publié"
   },
   {
@@ -170,7 +170,7 @@
   },
   {
    "periode": "2020-07",
-   "valeur": 8.7,
+   "valeur": 8.6,
    "statut": "publié"
   },
   {
@@ -345,12 +345,12 @@
   },
   {
    "periode": "2023-06",
-   "valeur": 7.4,
+   "valeur": 7.3,
    "statut": "publié"
   },
   {
    "periode": "2023-07",
-   "valeur": 7.5,
+   "valeur": 7.4,
    "statut": "publié"
   },
   {
@@ -430,7 +430,7 @@
   },
   {
    "periode": "2024-11",
-   "valeur": 7.3,
+   "valeur": 7.4,
    "statut": "publié"
   },
   {
@@ -445,7 +445,7 @@
   },
   {
    "periode": "2025-02",
-   "valeur": 7.5,
+   "valeur": 7.6,
    "statut": "publié"
   },
   {
@@ -465,12 +465,12 @@
   },
   {
    "periode": "2025-06",
-   "valeur": 7.7,
+   "valeur": 7.6,
    "statut": "publié"
   },
   {
    "periode": "2025-07",
-   "valeur": 7.8,
+   "valeur": 7.7,
    "statut": "publié"
   },
   {
@@ -490,7 +490,7 @@
   },
   {
    "periode": "2025-11",
-   "valeur": 7.9,
+   "valeur": 8.0,
    "statut": "publié"
   },
   {
@@ -500,7 +500,7 @@
   },
   {
    "periode": "2026-01",
-   "valeur": 8.0,
+   "valeur": 8.1,
    "statut": "publié"
   },
   {
@@ -535,12 +535,17 @@
   },
   {
    "periode": "2026-08",
-   "valeur": 8.3,
+   "valeur": 8.2,
    "statut": "publié"
   },
   {
    "periode": "2026-09",
-   "valeur": 8.5,
+   "valeur": 8.3,
+   "statut": "publié"
+  },
+  {
+   "periode": "2026-10",
+   "valeur": 8.3,
    "statut": "publié"
   }
  ]

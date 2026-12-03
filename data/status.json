@@ -1,5 +1,5 @@
 {
- "execution": "2026-12-01T23:49:30+00:00",
+ "execution": "2026-12-03T04:58:39+00:00",
  "resultats": [
   {
    "id": "dette_publique_pib",
@@ -46,8 +46,8 @@
   {
    "id": "chomage_bit",
    "ok": true,
-   "observations": 105,
-   "derniere_periode": "2026-09"
+   "observations": 106,
+   "derniere_periode": "2026-10"
   },
   {
    "id": "revenu_reel_menages",
@@ -101,7 +101,7 @@
    "id": "eur_usd",
    "ok": true,
    "observations": 120,
-   "derniere_periode": "2026-12-01"
+   "derniere_periode": "2026-12-02"
   }
  ]
 }
