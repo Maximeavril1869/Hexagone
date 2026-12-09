@@ -1,5 +1,5 @@
 {
- "execution": "2026-12-08T16:39:55+00:00",
+ "execution": "2026-12-09T18:55:39+00:00",
  "resultats": [
   {
    "id": "dette_publique_pib",
@@ -87,8 +87,9 @@
   },
   {
    "id": "taux_refi_bce",
-   "ok": false,
-   "erreur": "FetchError : HTTP 503"
+   "ok": true,
+   "observations": 48,
+   "derniere_periode": "2026-09-16"
   },
   {
    "id": "taux_long_terme_fr",
@@ -100,7 +101,7 @@
    "id": "eur_usd",
    "ok": true,
    "observations": 120,
-   "derniere_periode": "2026-12-08"
+   "derniere_periode": "2026-12-09"
   }
  ]
 }
