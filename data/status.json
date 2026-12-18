@@ -1,5 +1,5 @@
 {
- "execution": "2026-12-17T11:39:12+00:00",
+ "execution": "2026-12-18T11:16:06+00:00",
  "resultats": [
   {
    "id": "dette_publique_pib",
@@ -82,14 +82,14 @@
   {
    "id": "taux_depot_bce",
    "ok": true,
-   "observations": 69,
-   "derniere_periode": "2026-09-16"
+   "observations": 70,
+   "derniere_periode": "2026-12-23"
   },
   {
    "id": "taux_refi_bce",
    "ok": true,
-   "observations": 48,
-   "derniere_periode": "2026-09-16"
+   "observations": 49,
+   "derniere_periode": "2026-12-23"
   },
   {
    "id": "taux_long_terme_fr",
@@ -101,7 +101,7 @@
    "id": "eur_usd",
    "ok": true,
    "observations": 120,
-   "derniere_periode": "2026-12-16"
+   "derniere_periode": "2026-12-17"
   }
  ]
 }
