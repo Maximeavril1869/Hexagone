@@ -1,5 +1,5 @@
 {
- "execution": "2026-12-18T11:16:06+00:00",
+ "execution": "2026-12-19T10:44:11+00:00",
  "resultats": [
   {
    "id": "dette_publique_pib",
@@ -101,7 +101,7 @@
    "id": "eur_usd",
    "ok": true,
    "observations": 120,
-   "derniere_periode": "2026-12-17"
+   "derniere_periode": "2026-12-18"
   }
  ]
 }
