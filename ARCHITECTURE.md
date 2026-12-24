@@ -132,3 +132,7 @@ data/                             données normalisées (écrites par le collect
 ```
 
 Garde-fous du collecteur : une série en échec garde sa dernière version valide ; une réponse contenant plusieurs séries est refusée ; le statut de chaque série est écrit à chaque exécution ; les tests tournent avant chaque collecte. Côté page, une série dont la dernière observation est plus ancienne que sa périodicité ne le permet (annuelle 700 jours, trimestrielle 200, mensuelle 130, quotidienne 12) reçoit le badge « données anciennes » ; les taux directeurs, valables jusqu'à la décision suivante, n'ont pas ce contrôle.
+
+## Cache partagé entre applications
+
+Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `hexagone-v`), jamais ceux des autres.

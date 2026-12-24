@@ -103,6 +103,12 @@ Ce fichier retrace toutes les opérations effectuées, pour pouvoir reprendre le
 - Réponse de Perplexity sur Data Économie (aucun accès direct possible depuis l'environnement de développement), à relire avec prudence : l'outil précise lui-même ce qu'il n'a pas pu lire. Éléments : (1) jeu `situations-mensuelles-budgetaires-series-longues`, « situations mensuelles budgétaires de l'État des exercices 2013 à nos jours », fréquence « mensuel », mise à jour affichée le 13 octobre 2026 ; les données semblent être des fichiers joints (xlsx / csv, dont un « series_longues_smb_opendata_2024_20xx ») et non des enregistrements consultables par l'API ; champs, types et licence non lus ; (2) LFI récente : jeu non identifié (seul `loi-de-finances-initiale-pour-2019-lfi-2019` est confirmé, pour 2019) ; (3) exécution 2025 : identifiant `projet-de-loi-relatif-aux-resultats-de-la-gestion-et-portant-approbation-des-comptes-de-lannee-plrg-2025` lu dans une URL de pièce jointe, page non ouverte ; en-tête CSV de `annexe1_etat_ae_2025csv` lu (séparateur « ; », colonnes Mission, Programme, Titre, LFI, LFR, Report_N-1, …, AE_Consommees, Report_N+1) ; (4) `situation-mensuelle-de-l-etat` : publication en PDF, inutilisable pour le collecteur.
 - Conséquence pour la suite : Data Économie ne correspond pas au modèle actuel du collecteur (une série = une requête = des observations datées). Il faudra soit lire des fichiers joints (CSV, éventuellement xlsx), soit traiter ces données comme des tables annuelles pour l'étape 2 (leviers budgétaires). Décision à prendre avec l'utilisateur à la reprise.
 
+### 2026-12-24 — Version 3 : correction du cache hors ligne
+
+- Cause : tous les jeux partagent la même adresse GitHub Pages, donc le même espace de caches. À l'activation, `sw.js` effaçait tous les caches sauf le sien, y compris ceux des autres applications, qui ne s'ouvraient alors plus hors ligne. Les jeux ont été corrigés la veille.
+- `sw.js` n'efface plus que les caches dont le nom commence par `hexagone-v`.
+- Numéro de version affiché en pied de page (il ne l'était pas), à garder identique à `CACHE` dans `sw.js`.
+
 ## Questions ouvertes
 
 - GitHub Pages : actif, la page s'ouvre sur iPhone.
