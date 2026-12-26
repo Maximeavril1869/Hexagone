@@ -109,6 +109,10 @@ Ce fichier retrace toutes les opérations effectuées, pour pouvoir reprendre le
 - `sw.js` n'efface plus que les caches dont le nom commence par `hexagone-v`.
 - Numéro de version affiché en pied de page (il ne l'était pas), à garder identique à `CACHE` dans `sw.js`.
 
+## 2026-12-26 — 4 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## Questions ouvertes
 
 - GitHub Pages : actif, la page s'ouvre sur iPhone.

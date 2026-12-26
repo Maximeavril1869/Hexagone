@@ -1,7 +1,7 @@
 "use strict";
 
 // Réseau d'abord (toujours des données fraîches), cache en secours hors ligne.
-const CACHE = "hexagone-v3";
+const CACHE = "hexagone-v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {
